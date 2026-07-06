@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0"
+      xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.esfot.epn.proyectotalleres.proyectoproducto.VentanaController">
+   <children>
+      <ImageView fitHeight="600.0" fitWidth="800.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/fotodos.png" />
+         </image>
+      </ImageView>
+      <Label alignment="CENTER" layoutX="165.0" layoutY="70.0" prefHeight="35.0" prefWidth="454.0" style="-fx-text-fill: white;" text="Catálogo de Productos">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Label alignment="TOP_CENTER" layoutX="185.0" layoutY="117.0" prefHeight="17.0" prefWidth="92.0" style="-fx-text-fill: white;" text="Id:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label alignment="TOP_CENTER" layoutX="185.0" layoutY="150.0" prefHeight="17.0" prefWidth="92.0" style="-fx-text-fill: white;" text="Código:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label alignment="TOP_CENTER" layoutX="185.0" layoutY="182.0" prefHeight="17.0" prefWidth="92.0" style="-fx-text-fill: white;" text="Producto:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label alignment="TOP_CENTER" layoutX="185.0" layoutY="220.0" prefHeight="17.0" prefWidth="92.0" style="-fx-text-fill: white;" text="Precio:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCodigo" layoutX="277.0" layoutY="148.0" prefHeight="25.0" prefWidth="207.0" />
+      <TextField fx:id="txtProducto" layoutX="277.0" layoutY="183.0" prefHeight="25.0" prefWidth="207.0" />
+      <TextField fx:id="txtPrecio" layoutX="277.0" layoutY="221.0" prefHeight="25.0" prefWidth="207.0" />
+      <Button fx:id="btnBuscar" layoutX="496.0" layoutY="148.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="74.0" style="-fx-background-radius: 10;" onAction="#buscar" text="Buscar" />
+      <Button fx:id="btnInsertar" layoutX="165.0" layoutY="275.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="81.0" style="-fx-background-radius: 10;" onAction="#Insertar" text="Insertar" />
+      <Button fx:id="btnModificar" layoutX="267.0" layoutY="275.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="92.0" style="-fx-background-radius: 10;" onAction="#modificar" text="Modificar" />
+      <Button fx:id="btnMostrar" layoutX="373.0" layoutY="275.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="92.0" style="-fx-background-radius: 10;" onAction="#mostrar" text="Mostrar" />
+      <Button fx:id="btnEliminar" layoutX="487.0" layoutY="275.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="92.0" style="-fx-background-radius: 10;" onAction="#eliminar" text="Eliminar" />
+      <TableView fx:id="tblProductos" layoutX="177.0" layoutY="324.0" prefHeight="200.0" prefWidth="400.0" style="-fx-background-radius: 10;">
+        <columns>
+          <TableColumn fx:id="colId" prefWidth="75.0" text="Id" />
+          <TableColumn fx:id="colCodigo" prefWidth="94.39996337890625" text="Código" />
+            <TableColumn fx:id="colProducto" prefWidth="92.7999267578125" text="Producto" />
+            <TableColumn fx:id="colPrecio" prefWidth="102.39996337890625" text="Precio" />
+        </columns>
+      </TableView>
+   </children>
+</Pane>

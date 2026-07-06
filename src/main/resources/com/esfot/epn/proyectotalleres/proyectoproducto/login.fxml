@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane prefHeight="450.0" prefWidth="600.0" style="-fx-background-color: #D6EAF8;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.esfot.epn.proyectotalleres.proyectoproducto.LoginController">
+    <Label alignment="CENTER" layoutX="89.0" layoutY="35.0" prefHeight="32.0" prefWidth="443.0" text="INICIAR SESIÓN" textFill="#2C3E50">
+        <font>
+            <Font name="System Bold" size="22.0" />
+        </font>
+    </Label>
+    <Label layoutX="28.0" layoutY="120.0" text="Usuario:" textFill="#34495E">
+        <font>
+            <Font name="System Bold" size="14.0" />
+        </font>
+    </Label>
+    <TextField fx:id="txtUsuario" layoutX="99.0" layoutY="118.0" prefWidth="190.0" promptText="Ingrese su usuario" />
+
+    <Label layoutX="17.0" layoutY="162.0" text="Contraseña:" textFill="#34495E">
+        <font>
+            <Font name="System Bold" size="14.0" />
+        </font>
+    </Label>
+    <PasswordField fx:id="txtPassword" layoutX="99.0" layoutY="159.0" prefWidth="190.0" promptText="Ingrese su contraseña" />
+
+    <Label layoutX="43.0" layoutY="215.0" text="Rol:" textFill="#34495E">
+        <font>
+            <Font name="System Bold" size="14.0" />
+        </font>
+    </Label>
+    <ComboBox fx:id="cmbRol" layoutX="95.0" layoutY="213.0" prefWidth="190.0" />
+
+    <Button fx:id="btnIniciar" layoutX="86.0" layoutY="263.0" onAction="#inicio" prefWidth="170.0" style="-fx-background-color: #2C3E50; -fx-text-fill: white; -fx-background-radius: 8; -fx-font-weight: bold;" text="Iniciar Sesión" />
+
+    <Button fx:id="btnRegistrar" layoutX="86.0" layoutY="320.0" onAction="#registro" prefWidth="170.0" style="-fx-background-color: #95A5A6; -fx-text-fill: white; -fx-background-radius: 8; -fx-font-weight: bold;" text="Registrarse" />
+   <ImageView fitHeight="230.0" fitWidth="293.0" layoutX="300.0" layoutY="105.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../img/fototres.png" />
+      </image>
+   </ImageView>
+
+</Pane>
